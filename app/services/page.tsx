@@ -2,75 +2,87 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Medical Services - Dr. Smith',
-  description: 'Comprehensive healthcare services including preventive care, chronic disease management, and more.',
+  title: 'Gynecology & Obstetrics Services',
+  description: 'Specialized care in gynecology, obstetrics, fertility, breast diseases, laparoscopic surgery, and ultrasound.',
 };
 
 const services = [
   {
-    title: 'General Consultation',
-    description: 'Comprehensive health assessments, routine check-ups, and diagnosis of common medical conditions.',
-    icon: '🩺',
+    title: 'Gynecology & Obstetrics',
+    description: 'Comprehensive women\'s health care including prenatal care, pregnancy monitoring, and gynecological examinations.',
+    icon: '👶',
     features: [
-      'Annual physical examinations',
-      'Health risk assessments',
-      'Diagnostic testing',
-      'Treatment planning'
-    ]
-  },
-  {
-    title: 'Preventive Care',
-    description: 'Stay healthy with regular screenings, vaccinations, and wellness counseling.',
-    icon: '💉',
-    features: [
-      'Immunizations and vaccines',
-      'Health screenings',
-      'Lifestyle counseling',
-      'Disease prevention strategies'
-    ]
-  },
-  {
-    title: 'Chronic Disease Management',
-    description: 'Ongoing care and support for managing long-term health conditions.',
-    icon: '❤️',
-    features: [
-      'Diabetes management',
-      'Hypertension control',
-      'Asthma treatment',
-      'Medication management'
-    ]
-  },
-  {
-    title: 'Women\'s Health',
-    description: 'Comprehensive healthcare services tailored to women\'s unique needs.',
-    icon: '👩‍⚕️',
-    features: [
-      'Annual gynecological exams',
-      'Contraceptive counseling',
-      'Prenatal care coordination',
+      'Prenatal and postnatal care',
+      'Pregnancy monitoring and consultations',
+      'Delivery and labor management',
+      'Gynecological examinations',
+      'Contraception counseling',
       'Menopause management'
     ]
   },
   {
-    title: 'Minor Procedures',
-    description: 'In-office procedures performed in a comfortable, clinical setting.',
-    icon: '🔬',
+    title: 'Sterility & Fertility Treatment',
+    description: 'Expert evaluation and treatment for couples experiencing fertility challenges.',
+    icon: '🤰',
     features: [
-      'Wound care and suturing',
-      'Skin biopsies',
-      'Joint injections',
-      'Minor surgical procedures'
+      'Fertility assessment and diagnosis',
+      'Ovulation induction',
+      'Fertility counseling',
+      'Hormonal treatment',
+      'Pre-conception counseling',
+      'Infertility management'
     ]
   },
   {
-    title: 'Mental Health Support',
-    description: 'Compassionate care for mental health concerns and emotional wellbeing.',
-    icon: '🧠',
+    title: 'Breast Diseases',
+    description: 'Specialized care for breast health including screening, diagnosis, and treatment of breast conditions.',
+    icon: '🎗️',
     features: [
-      'Anxiety and depression screening',
-      'Stress management',
-      'Counseling referrals',
-      'Mental health medication management'
+      'Breast examination and screening',
+      'Breast ultrasound',
+      'Breast disease diagnosis',
+      'Benign breast condition treatment',
+      'Breast cancer screening',
+      'Follow-up care and monitoring'
+    ]
+  },
+  {
+    title: 'Laparoscopic Surgery',
+    description: 'Minimally invasive surgical procedures with faster recovery and less scarring.',
+    icon: '🔬',
+    features: [
+      'Laparoscopic hysterectomy',
+      'Ovarian cyst removal',
+      'Endometriosis treatment',
+      'Fibroid removal',
+      'Tubal ligation',
+      'Diagnostic laparoscopy'
+    ]
+  },
+  {
+    title: 'Ultrasound Services',
+    description: 'Advanced ultrasound imaging for accurate diagnosis and pregnancy monitoring.',
+    icon: '📡',
+    features: [
+      'Obstetric ultrasound (2D, 3D, 4D)',
+      'Fetal growth monitoring',
+      'Pelvic ultrasound',
+      'Breast ultrasound',
+      'Transvaginal ultrasound',
+      'Early pregnancy assessment'
+    ]
+  },
+  {
+    title: 'Women\'s Health Consultation',
+    description: 'Personalized consultations for all aspects of women\'s health and wellness.',
+    icon: '💊',
+    features: [
+      'Annual gynecological check-ups',
+      'Pap smear testing',
+      'STI screening and treatment',
+      'Hormonal disorder management',
+      'Menstrual disorder treatment',
+      'Preventive care counseling'
     ]
   }
 ];
@@ -84,7 +96,7 @@ export default function Services() {
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">Our Services</h1>
             <p className="text-xl text-primary-100">
-              Comprehensive healthcare services designed to meet all your medical needs
+              Specialized care in Gynecology, Obstetrics, Fertility, Breast Health, and Minimally Invasive Surgery
             </p>
           </div>
         </div>
@@ -93,6 +105,14 @@ export default function Services() {
       {/* Services Grid */}
       <section className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold mb-4">Comprehensive Women's Healthcare</h2>
+            <p className="text-gray-600 max-w-3xl mx-auto">
+              We provide expert medical care with a focus on women's health at every stage of life, 
+              from adolescence through pregnancy and menopause.
+            </p>
+          </div>
+
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service, index) => (
               <div 
@@ -116,20 +136,40 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Insurance Section */}
+      {/* Why Choose Us */}
       <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold mb-6">Insurance & Payment</h2>
-          <p className="text-gray-600 max-w-2xl mx-auto mb-8">
-            We accept most major insurance plans. Contact our office to verify your coverage. 
-            We also offer flexible payment options for uninsured patients.
-          </p>
-          <Link 
-            href="/contact" 
-            className="inline-block bg-primary-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-primary-700 transition-colors duration-200"
-          >
-            Contact Us About Insurance
-          </Link>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold mb-12 text-center">Why Choose Our Practice</h2>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="text-center">
+              <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-3xl">🎓</span>
+              </div>
+              <h3 className="font-bold text-lg mb-2">Expert Care</h3>
+              <p className="text-gray-600 text-sm">Board-certified specialist with years of experience</p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-3xl">🏥</span>
+              </div>
+              <h3 className="font-bold text-lg mb-2">Modern Equipment</h3>
+              <p className="text-gray-600 text-sm">Latest technology for diagnosis and treatment</p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-3xl">💝</span>
+              </div>
+              <h3 className="font-bold text-lg mb-2">Compassionate Approach</h3>
+              <p className="text-gray-600 text-sm">Personalized care with empathy and understanding</p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-3xl">⏰</span>
+              </div>
+              <h3 className="font-bold text-lg mb-2">Flexible Hours</h3>
+              <p className="text-gray-600 text-sm">Convenient scheduling to fit your lifestyle</p>
+            </div>
+          </div>
         </div>
       </section>
 

@@ -62,7 +62,7 @@ export default function Appointments() {
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">Book an Appointment</h1>
             <p className="text-xl text-primary-100">
-              Schedule your visit in just a few simple steps
+              Schedule your consultation for gynecology, obstetrics, or women's health services
             </p>
           </div>
         </div>
@@ -174,8 +174,8 @@ export default function Appointments() {
                       onChange={handleChange}
                       className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
                     >
-                      <option value="yes">Yes, i am a new patient</option>
-                      <option value="no">No, i am an existing patient</option>
+                      <option value="yes">Yes, I'm a new patient</option>
+                      <option value="no">No, I'm an existing patient</option>
                     </select>
                   </div>
                 </div>
@@ -237,11 +237,13 @@ export default function Appointments() {
                       className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
                     >
                       <option value="">Select a reason</option>
-                      <option value="routine">Routine Check-up</option>
-                      <option value="illness">Illness/Symptoms</option>
+                      <option value="prenatal">Prenatal Care / Pregnancy Check-up</option>
+                      <option value="gynecology">Gynecological Consultation</option>
+                      <option value="fertility">Fertility Consultation</option>
+                      <option value="breast">Breast Health Consultation</option>
+                      <option value="ultrasound">Ultrasound Appointment</option>
+                      <option value="surgery">Surgical Consultation</option>
                       <option value="followup">Follow-up Visit</option>
-                      <option value="preventive">Preventive Care</option>
-                      <option value="chronic">Chronic Disease Management</option>
                       <option value="other">Other</option>
                     </select>
                   </div>
@@ -287,7 +289,7 @@ export default function Appointments() {
               </button>
 
               <p className="text-sm text-gray-500 mt-4 text-center">
-                * Required fields. We will contact you within 24 hours to confirm your appointment.
+                * Required fields. We'll contact you within 24 hours to confirm your appointment.
               </p>
             </form>
           </div>
