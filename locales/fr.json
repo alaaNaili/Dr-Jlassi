@@ -1,0 +1,354 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "services": "Services",
+    "contact": "Contact",
+    "bookAppointment": "Prendre Rendez-vous"
+  },
+  "home": {
+    "hero": {
+      "title": "Soins de Santé Experts pour Femmes",
+      "subtitle": "Spécialisée en Gynécologie, Obstétrique, Traitement de la Fertilité et Chirurgie Mini-Invasive",
+      "description": "Fournir des soins personnalisés et compatissants aux femmes à chaque étape de la vie",
+      "bookButton": "Prendre Rendez-vous",
+      "servicesButton": "Nos Services"
+    },
+    "features": {
+      "experience": "20+ Ans d'Expérience",
+      "experienceDesc": "Experte en santé féminine",
+      "technology": "Technologie Avancée",
+      "technologyDesc": "Échographie 3D/4D & laparoscopie",
+      "care": "Soins Compatissants",
+      "careDesc": "Votre confort est notre priorité"
+    },
+    "specialties": {
+      "title": "Nos Spécialités",
+      "subtitle": "Services de soins de santé complets pour les femmes avec expertise et compassion",
+      "gynecology": {
+        "title": "Gynécologie & Obstétrique",
+        "desc": "Soins prénatals complets, surveillance de grossesse et services de santé gynécologique"
+      },
+      "fertility": {
+        "title": "Traitement de Fertilité",
+        "desc": "Évaluation experte et traitement personnalisé pour les défis de fertilité"
+      },
+      "breast": {
+        "title": "Maladies du Sein",
+        "desc": "Dépistage, diagnostic et traitement complets des affections mammaires"
+      },
+      "laparoscopy": {
+        "title": "Chirurgie Laparoscopique",
+        "desc": "Procédures mini-invasives pour une récupération plus rapide et de meilleurs résultats"
+      },
+      "ultrasound": {
+        "title": "Services d'Échographie",
+        "desc": "Imagerie 2D, 3D et 4D avancée pour un diagnostic précis"
+      },
+      "womensHealth": {
+        "title": "Santé des Femmes",
+        "desc": "Soins préventifs, dépistages et traitements pour toutes les étapes de la vie"
+      },
+      "learnMore": "En savoir plus"
+    },
+    "whyChoose": {
+      "title": "Pourquoi Choisir Notre Cabinet",
+      "subtitle": "Nous combinons expertise, technologie et compassion pour fournir des soins exceptionnels",
+      "certified": {
+        "title": "Certifiée",
+        "desc": "Formation spécialisée et certification en gynécologie & obstétrique"
+      },
+      "facility": {
+        "title": "Installation Moderne",
+        "desc": "Équipement de pointe incluant l'échographie 3D/4D"
+      },
+      "personalized": {
+        "title": "Soins Personnalisés",
+        "desc": "Attention individuelle et plans de traitement personnalisés"
+      },
+      "scheduling": {
+        "title": "Horaires Flexibles",
+        "desc": "Rendez-vous pratiques adaptés à votre emploi du temps"
+      }
+    },
+    "cta": {
+      "title": "Prêt à Prendre le Contrôle de Votre Santé?",
+      "subtitle": "Planifiez votre consultation aujourd'hui et bénéficiez de soins experts et compatissants",
+      "button": "Réserver Votre Rendez-vous"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "À Propos de Notre Cabinet",
+      "subtitle": "Dédié à fournir des soins experts en santé féminine depuis plus de 20 ans"
+    },
+    "partner": {
+      "title": "Votre Partenaire en Santé Féminine",
+      "p1": "En tant que spécialiste certifiée en Gynécologie et Obstétrique, je m'engage à fournir des soins complets et compatissants aux femmes à chaque étape de leur vie. Avec plus de 20 ans d'expérience, j'ai consacré ma carrière à aider les femmes à atteindre une santé et un bien-être optimaux.",
+      "p2": "Mon cabinet se concentre sur la création d'un environnement confortable et solidaire où les femmes se sentent écoutées et respectées. Je crois en un partenariat avec mes patientes pour développer des plans de traitement personnalisés qui répondent à leurs besoins et préoccupations uniques.",
+      "p3": "Que vous planifiez une grossesse, gériez une condition gynécologique ou recherchiez des soins préventifs, je suis là pour vous guider avec expertise, empathie et les dernières avancées médicales."
+    },
+    "specializations": {
+      "title": "Domaines de Spécialisation",
+      "obstetrics": {
+        "title": "Obstétrique",
+        "desc": "Soins prénatals complets, surveillance de grossesse et services d'accouchement pour assurer la santé de la mère et du bébé."
+      },
+      "fertility": {
+        "title": "Fertilité & Stérilité",
+        "desc": "Évaluation et traitement experts pour les couples confrontés à des défis de fertilité, avec des plans de traitement personnalisés."
+      },
+      "breast": {
+        "title": "Maladies du Sein",
+        "desc": "Services complets de santé mammaire incluant le dépistage, le diagnostic et le traitement de diverses affections mammaires."
+      },
+      "laparoscopy": {
+        "title": "Chirurgie Laparoscopique",
+        "desc": "Techniques chirurgicales mini-invasives pour une récupération plus rapide, moins de douleur et des cicatrices minimes."
+      },
+      "ultrasound": {
+        "title": "Imagerie par Échographie",
+        "desc": "Technologie d'échographie avancée incluant l'imagerie 2D, 3D et 4D pour un diagnostic précis et une surveillance de grossesse."
+      },
+      "gynecology": {
+        "title": "Gynécologie",
+        "desc": "Soins gynécologiques complets incluant examens de routine, prévention des maladies et traitement de diverses conditions."
+      }
+    },
+    "credentials": {
+      "title": "Formation & Qualifications",
+      "education": "Formation Médicale",
+      "memberships": "Affiliations Professionnelles",
+      "md": {
+        "title": "Diplôme de Médecine (MD)",
+        "org": "Faculté de Médecine Tunis"
+      },
+      "specialization": {
+        "title": "Spécialisation en Gynécologie & Obstétrique",
+        "org": "Programme de Résidence, Hôpital Universitaire"
+      },
+      "laparoscopy": {
+        "title": "Formation Avancée en Chirurgie Laparoscopique",
+        "org": "Certification Internationale"
+      },
+      "boardCertified": {
+        "title": "Certifiée en Obstétrique & Gynécologie",
+        "org": "Certification Nationale"
+      },
+      "member": {
+        "title": "Membre, Société de Gynécologie & Obstétrique",
+        "org": "Membre Professionnel Actif"
+      },
+      "ultrasound": {
+        "title": "Spécialiste Certifiée en Échographie",
+        "org": "Certification en Imagerie Avancée"
+      }
+    },
+    "philosophy": {
+      "title": "Notre Philosophie",
+      "quote": "Chaque femme mérite des soins compatissants et personnalisés dispensés avec respect et compréhension. Mon objectif est de donner aux femmes les connaissances sur leur santé et de fournir les soins médicaux de la plus haute qualité dans un environnement confortable et solidaire.",
+      "commitment": "Je m'engage à rester à la pointe des avancées médicales tout en ne perdant jamais de vue le côté humain de la médecine. Votre santé, votre confort et votre bien-être sont mes priorités principales."
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Nos Services",
+      "subtitle": "Spécialisée en Gynécologie, Obstétrique, Fertilité, Santé Mammaire et Chirurgie Mini-Invasive"
+    },
+    "comprehensive": {
+      "title": "Soins de Santé Complets pour les Femmes",
+      "subtitle": "Nous fournissons des soins médicaux experts axés sur la santé des femmes à chaque étape de la vie, de l'adolescence à la grossesse et à la ménopause."
+    },
+    "gynecology": {
+      "title": "Gynécologie & Obstétrique",
+      "desc": "Soins de santé complets pour les femmes incluant soins prénatals, surveillance de grossesse et examens gynécologiques.",
+      "features": [
+        "Soins prénatals et postnatals",
+        "Surveillance et consultations de grossesse",
+        "Gestion du travail et de l'accouchement",
+        "Examens gynécologiques",
+        "Conseil en contraception",
+        "Gestion de la ménopause"
+      ]
+    },
+    "fertility": {
+      "title": "Stérilité & Traitement de Fertilité",
+      "desc": "Évaluation et traitement experts pour les couples confrontés à des défis de fertilité.",
+      "features": [
+        "Évaluation et diagnostic de fertilité",
+        "Induction de l'ovulation",
+        "Conseil en fertilité",
+        "Traitement hormonal",
+        "Conseil préconceptionnel",
+        "Gestion de l'infertilité"
+      ]
+    },
+    "breast": {
+      "title": "Maladies du Sein",
+      "desc": "Soins spécialisés pour la santé mammaire incluant dépistage, diagnostic et traitement des affections mammaires.",
+      "features": [
+        "Examen et dépistage mammaire",
+        "Échographie mammaire",
+        "Diagnostic des maladies du sein",
+        "Traitement des affections mammaires bénignes",
+        "Dépistage du cancer du sein",
+        "Suivi et surveillance"
+      ]
+    },
+    "laparoscopy": {
+      "title": "Chirurgie Laparoscopique",
+      "desc": "Procédures chirurgicales mini-invasives avec récupération plus rapide et moins de cicatrices.",
+      "features": [
+        "Hystérectomie laparoscopique",
+        "Ablation de kyste ovarien",
+        "Traitement de l'endométriose",
+        "Ablation de fibromes",
+        "Ligature des trompes",
+        "Laparoscopie diagnostique"
+      ]
+    },
+    "ultrasound": {
+      "title": "Services d'Échographie",
+      "desc": "Imagerie par échographie avancée pour un diagnostic précis et une surveillance de grossesse.",
+      "features": [
+        "Échographie obstétricale (2D, 3D, 4D)",
+        "Surveillance de la croissance fœtale",
+        "Échographie pelvienne",
+        "Échographie mammaire",
+        "Échographie transvaginale",
+        "Évaluation de grossesse précoce"
+      ]
+    },
+    "womensHealth": {
+      "title": "Consultation en Santé des Femmes",
+      "desc": "Consultations personnalisées pour tous les aspects de la santé et du bien-être des femmes.",
+      "features": [
+        "Bilans gynécologiques annuels",
+        "Test Pap",
+        "Dépistage et traitement des IST",
+        "Gestion des troubles hormonaux",
+        "Traitement des troubles menstruels",
+        "Conseil en soins préventifs"
+      ]
+    },
+    "whyChoose": {
+      "title": "Pourquoi Choisir Notre Cabinet",
+      "expert": {
+        "title": "Soins Experts",
+        "desc": "Spécialiste certifiée avec des années d'expérience"
+      },
+      "equipment": {
+        "title": "Équipement Moderne",
+        "desc": "Dernière technologie pour le diagnostic et le traitement"
+      },
+      "approach": {
+        "title": "Approche Compatissante",
+        "desc": "Soins personnalisés avec empathie et compréhension"
+      },
+      "hours": {
+        "title": "Horaires Flexibles",
+        "desc": "Planification pratique adaptée à votre style de vie"
+      }
+    },
+    "cta": {
+      "title": "Prêt à Planifier Votre Visite?",
+      "subtitle": "Faites le premier pas vers une meilleure santé. Réservez votre rendez-vous aujourd'hui.",
+      "button": "Prendre Rendez-vous"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contactez-Nous",
+      "subtitle": "Nous sommes là pour vous aider. Contactez-nous pour toute question ou préoccupation."
+    },
+    "getInTouch": "Entrer en Contact",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "officeHours": "Heures d'Ouverture",
+    "hours": {
+      "weekdays": "Lundi - Vendredi: 9h00 - 18h00",
+      "saturday": "Samedi: 9h00 - 14h00",
+      "sunday": "Dimanche: Fermé"
+    },
+    "phoneSchedule": "Lun-Ven: 9h00 - 18h00",
+    "emailResponse": "Nous répondrons dans les 24 heures",
+    "form": {
+      "title": "Envoyez-nous un Message",
+      "fullName": "Nom Complet",
+      "emailAddress": "Adresse Email",
+      "phoneNumber": "Numéro de Téléphone",
+      "subject": "Sujet",
+      "selectSubject": "Sélectionnez un sujet",
+      "appointmentInquiry": "Demande de Rendez-vous",
+      "medicalQuestion": "Question Médicale",
+      "insuranceQuestion": "Question d'Assurance",
+      "other": "Autre",
+      "message": "Message",
+      "sending": "Envoi...",
+      "sendMessage": "Envoyer le Message",
+      "required": "* Obligatoire",
+      "successMessage": "Merci! Nous vous répondrons bientôt."
+    }
+  },
+  "appointments": {
+    "hero": {
+      "title": "Prendre Rendez-vous",
+      "subtitle": "Planifiez votre consultation pour la gynécologie, l'obstétrique ou les services de santé des femmes"
+    },
+    "form": {
+      "title": "Informations sur la Patiente",
+      "subtitle": "Veuillez remplir le formulaire ci-dessous pour demander un rendez-vous",
+      "personalDetails": "Détails Personnels",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Adresse Email",
+      "phone": "Numéro de Téléphone",
+      "dateOfBirth": "Date de Naissance",
+      "newPatient": "Êtes-vous une nouvelle patiente?",
+      "yesNew": "Oui, je suis une nouvelle patiente",
+      "noExisting": "Non, je suis une patiente existante",
+      "appointmentDetails": "Détails du Rendez-vous",
+      "preferredDate": "Date Préférée",
+      "preferredTime": "Heure Préférée",
+      "selectTime": "Sélectionnez une heure",
+      "reasonForVisit": "Motif de la Visite",
+      "selectReason": "Sélectionnez un motif",
+      "prenatal": "Soins Prénatals / Consultation de Grossesse",
+      "gynecology": "Consultation Gynécologique",
+      "fertility": "Consultation de Fertilité",
+      "breast": "Consultation Santé Mammaire",
+      "ultrasound": "Rendez-vous d'Échographie",
+      "surgery": "Consultation Chirurgicale",
+      "followup": "Visite de Suivi",
+      "other": "Autre",
+      "insuranceProvider": "Fournisseur d'Assurance",
+      "insurancePlaceholder": "ex: Blue Cross, Aetna, Auto-payant",
+      "additionalNotes": "Notes Supplémentaires",
+      "notesPlaceholder": "Des informations supplémentaires que nous devrions connaître?",
+      "submitting": "Envoi de la Demande...",
+      "requestButton": "Demander un Rendez-vous",
+      "requiredNote": "* Champs obligatoires. Nous vous contacterons dans les 24 heures pour confirmer votre rendez-vous.",
+      "successMessage": "Votre demande de rendez-vous a été reçue! Nous vous contacterons sous peu pour confirmer votre rendez-vous.",
+      "successTitle": "Succès!"
+    }
+  },
+  "footer": {
+    "title": "Gynécologie & Obstétrique",
+    "description": "Soins spécialisés en santé des femmes, fertilité, maladies du sein et chirurgie mini-invasive.",
+    "quickLinks": "Liens Rapides",
+    "aboutUs": "À Propos",
+    "contact": "Contact",
+    "contactInfo": "Contact",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "hours": "Heures d'Ouverture",
+    "hoursSchedule": {
+      "weekdays": "Lun-Ven: 9h00 - 18h00",
+      "saturday": "Samedi: 9h00 - 14h00",
+      "sunday": "Dimanche: Fermé"
+    },
+    "copyright": "Gynécologie & Obstétrique Spécialiste. Tous droits réservés."
+  }
+}

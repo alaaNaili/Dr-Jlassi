@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import dynamic from 'next/dynamic';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 // Dynamically import the map component with no SSR
 const ContactMap = dynamic(() => import('@/components/ContactMap'), {
@@ -14,6 +15,7 @@ const ContactMap = dynamic(() => import('@/components/ContactMap'), {
 });
 
 export default function Contact() {
+  const { t } = useLanguage();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -38,7 +40,7 @@ export default function Contact() {
     // Simulate form submission
     await new Promise(resolve => setTimeout(resolve, 1500));
     
-    setSubmitMessage('Thank you! We will get back to you soon.');
+    setSubmitMessage(t.contact.form.successMessage);
     setIsSubmitting(false);
     
     // Reset form
@@ -59,9 +61,9 @@ export default function Contact() {
       <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">Contact Us</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6">{t.contact.hero.title}</h1>
             <p className="text-xl text-primary-100">
-              We are here to help. Reach out with any questions or concerns.
+              {t.contact.hero.subtitle}
             </p>
           </div>
         </div>
@@ -73,7 +75,7 @@ export default function Contact() {
           <div className="grid md:grid-cols-2 gap-12">
             {/* Contact Information */}
             <div>
-              <h2 className="text-3xl font-bold mb-8">Get In Touch</h2>
+              <h2 className="text-3xl font-bold mb-8">{t.contact.getInTouch}</h2>
               
               <div className="space-y-6">
                 <div className="flex items-start">
@@ -81,7 +83,7 @@ export default function Contact() {
                     <span className="text-2xl">📍</span>
                   </div>
                   <div className="ml-4">
-                    <h3 className="font-bold text-lg mb-1">Address</h3>
+                    <h3 className="font-bold text-lg mb-1">{t.contact.address}</h3>
                     <p className="text-gray-600">Immeuble El Hakim, 2éme étage</p>
                     <p className="text-gray-600">Rue de Paris, Ben Arous</p>
                   </div>
@@ -92,9 +94,9 @@ export default function Contact() {
                     <span className="text-2xl">📞</span>
                   </div>
                   <div className="ml-4">
-                    <h3 className="font-bold text-lg mb-1">Phone</h3>
+                    <h3 className="font-bold text-lg mb-1">{t.contact.phone}</h3>
                     <p className="text-gray-600">(+216) 79 391 011 | (+216) 98 819 243</p>
-                    <p className="text-sm text-gray-500">Mon-Fri: 9AM - 6PM</p>
+                    <p className="text-sm text-gray-500">{t.contact.phoneSchedule}</p>
                   </div>
                 </div>
 
@@ -103,9 +105,9 @@ export default function Contact() {
                     <span className="text-2xl">✉️</span>
                   </div>
                   <div className="ml-4">
-                    <h3 className="font-bold text-lg mb-1">Email</h3>
+                    <h3 className="font-bold text-lg mb-1">{t.contact.email}</h3>
                     <p className="text-gray-600">naj9450@yahoo.fr</p>
-                    <p className="text-sm text-gray-500">We will respond within 24 hours</p>
+                    <p className="text-sm text-gray-500">{t.contact.emailResponse}</p>
                   </div>
                 </div>
 
@@ -114,10 +116,10 @@ export default function Contact() {
                     <span className="text-2xl">⏰</span>
                   </div>
                   <div className="ml-4">
-                    <h3 className="font-bold text-lg mb-1">Office Hours</h3>
-                    <p className="text-gray-600">Monday - Friday: 9:00 AM - 6:00 PM</p>
-                    <p className="text-gray-600">Saturday: 9:00 AM - 2:00 PM</p>
-                    <p className="text-gray-600">Sunday: Closed</p>
+                    <h3 className="font-bold text-lg mb-1">{t.contact.officeHours}</h3>
+                    <p className="text-gray-600">{t.contact.hours.weekdays}</p>
+                    <p className="text-gray-600">{t.contact.hours.saturday}</p>
+                    <p className="text-gray-600">{t.contact.hours.sunday}</p>
                   </div>
                 </div>
               </div>
@@ -129,7 +131,7 @@ export default function Contact() {
             {/* Contact Form */}
             <div>
               <div className="bg-white border border-gray-200 rounded-xl p-8">
-                <h2 className="text-2xl font-bold mb-6">Send Us a Message</h2>
+                <h2 className="text-2xl font-bold mb-6">{t.contact.form.title}</h2>
                 
                 {submitMessage && (
                   <div className="mb-6 p-4 bg-accent-50 border border-accent-200 text-accent-800 rounded-lg">
@@ -140,7 +142,7 @@ export default function Contact() {
                 <form onSubmit={handleSubmit}>
                   <div className="mb-4">
                     <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                      Full Name *
+                      {t.contact.form.fullName} *
                     </label>
                     <input
                       type="text"
@@ -155,7 +157,7 @@ export default function Contact() {
 
                   <div className="mb-4">
                     <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                      Email Address *
+                      {t.contact.form.emailAddress} *
                     </label>
                     <input
                       type="email"
@@ -170,7 +172,7 @@ export default function Contact() {
 
                   <div className="mb-4">
                     <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-2">
-                      Phone Number
+                      {t.contact.form.phoneNumber}
                     </label>
                     <input
                       type="tel"
@@ -184,7 +186,7 @@ export default function Contact() {
 
                   <div className="mb-4">
                     <label htmlFor="subject" className="block text-sm font-medium text-gray-700 mb-2">
-                      Subject *
+                      {t.contact.form.subject} *
                     </label>
                     <select
                       id="subject"
@@ -194,17 +196,17 @@ export default function Contact() {
                       onChange={handleChange}
                       className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
                     >
-                      <option value="">Select a subject</option>
-                      <option value="appointment">Appointment Inquiry</option>
-                      <option value="medical">Medical Question</option>
-                      <option value="insurance">Insurance Question</option>
-                      <option value="other">Other</option>
+                      <option value="">{t.contact.form.selectSubject}</option>
+                      <option value="appointment">{t.contact.form.appointmentInquiry}</option>
+                      <option value="medical">{t.contact.form.medicalQuestion}</option>
+                      <option value="insurance">{t.contact.form.insuranceQuestion}</option>
+                      <option value="other">{t.contact.form.other}</option>
                     </select>
                   </div>
 
                   <div className="mb-6">
                     <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
-                      Message *
+                      {t.contact.form.message} *
                     </label>
                     <textarea
                       id="message"
@@ -222,7 +224,7 @@ export default function Contact() {
                     disabled={isSubmitting}
                     className="w-full bg-primary-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-primary-700 transition-colors duration-200 disabled:bg-gray-400 disabled:cursor-not-allowed"
                   >
-                    {isSubmitting ? 'Sending...' : 'Send Message'}
+                    {isSubmitting ? t.contact.form.sending : t.contact.form.sendMessage}
                   </button>
                 </form>
               </div>

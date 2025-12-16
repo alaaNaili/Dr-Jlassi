@@ -2,33 +2,39 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const { language, setLanguage, t } = useLanguage();
 
   const navLinks = [
-    { name: 'Home', href: '/' },
-    { name: 'About', href: '/about' },
-    { name: 'Services', href: '/services' },
-    { name: 'Contact', href: '/contact' },
+    { name: t.nav.home, href: '/' },
+    { name: t.nav.about, href: '/about' },
+    { name: t.nav.services, href: '/services' },
+    { name: t.nav.contact, href: '/contact' },
   ];
 
+  const toggleLanguage = () => {
+    setLanguage(language === 'en' ? 'fr' : 'en');
+  };
+
   return (
-    <nav className="bg-white px-4 shadow-md sticky top-0 z-50">
-      <div className="container-custom">
+    <nav className="bg-white shadow-md sticky top-0 z-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <div className="w-10 h-10 bg-primary-600 rounded-lg flex items-center justify-center">
-              <span className="text-white text-xl font-bold">Dr</span>
+              <span className="text-white text-xl font-bold">Dr.</span>
             </div>
-            <span className="text-xl font-heading font-bold text-gray-900">
-              Dr. Jlassi Najoua
+            <span className="text-lg md:text-xl font-heading font-bold text-gray-900">
+              Khelifi Najoua
             </span>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-6">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
@@ -38,8 +44,18 @@ export default function Navbar() {
                 {link.name}
               </Link>
             ))}
-            <Link href="/appointments" className="btn-primary">
-              Book Appointment
+            
+            {/* Language Switcher */}
+            <button
+              onClick={toggleLanguage}
+              className="flex items-center space-x-1 text-gray-700 hover:text-primary-600 font-medium transition-colors duration-200"
+            >
+              <span className="text-xl">{language === 'en' ? '🇫🇷' : '🇬🇧'}</span>
+              <span>{language === 'en' ? 'FR' : 'EN'}</span>
+            </button>
+
+            <Link href="/appointments" className="bg-primary-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-primary-700 transition-colors duration-200">
+              {t.nav.bookAppointment}
             </Link>
           </div>
 
@@ -86,12 +102,25 @@ export default function Navbar() {
                 {link.name}
               </Link>
             ))}
+            
+            {/* Mobile Language Switcher */}
+            <button
+              onClick={() => {
+                toggleLanguage();
+                setIsOpen(false);
+              }}
+              className="w-full text-left py-2 text-gray-700 hover:text-primary-600 font-medium flex items-center space-x-2"
+            >
+              <span className="text-xl">{language === 'en' ? '🇫🇷' : '🇬🇧'}</span>
+              <span>{language === 'en' ? 'Français' : 'English'}</span>
+            </button>
+
             <Link
               href="/appointments"
-              className="block mt-4 btn-primary text-center"
+              className="block mt-4 bg-primary-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-primary-700 transition-colors duration-200 text-center"
               onClick={() => setIsOpen(false)}
             >
-              Book Appointment
+              {t.nav.bookAppointment}
             </Link>
           </div>
         )}

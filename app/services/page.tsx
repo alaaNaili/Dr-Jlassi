@@ -1,102 +1,59 @@
-import type { Metadata } from 'next';
+'use client';
+
 import Link from 'next/link';
-
-export const metadata: Metadata = {
-  title: 'Gynecology & Obstetrics Services',
-  description: 'Specialized care in gynecology, obstetrics, fertility, breast diseases, laparoscopic surgery, and ultrasound.',
-};
-
-const services = [
-  {
-    title: 'Gynecology & Obstetrics',
-    description: 'Comprehensive women\'s health care including prenatal care, pregnancy monitoring, and gynecological examinations.',
-    icon: '👶',
-    features: [
-      'Prenatal and postnatal care',
-      'Pregnancy monitoring and consultations',
-      'Delivery and labor management',
-      'Gynecological examinations',
-      'Contraception counseling',
-      'Menopause management'
-    ]
-  },
-  {
-    title: 'Sterility & Fertility Treatment',
-    description: 'Expert evaluation and treatment for couples experiencing fertility challenges.',
-    icon: '🤰',
-    features: [
-      'Fertility assessment and diagnosis',
-      'Ovulation induction',
-      'Fertility counseling',
-      'Hormonal treatment',
-      'Pre-conception counseling',
-      'Infertility management'
-    ]
-  },
-  {
-    title: 'Breast Diseases',
-    description: 'Specialized care for breast health including screening, diagnosis, and treatment of breast conditions.',
-    icon: '🎗️',
-    features: [
-      'Breast examination and screening',
-      'Breast ultrasound',
-      'Breast disease diagnosis',
-      'Benign breast condition treatment',
-      'Breast cancer screening',
-      'Follow-up care and monitoring'
-    ]
-  },
-  {
-    title: 'Laparoscopic Surgery',
-    description: 'Minimally invasive surgical procedures with faster recovery and less scarring.',
-    icon: '🔬',
-    features: [
-      'Laparoscopic hysterectomy',
-      'Ovarian cyst removal',
-      'Endometriosis treatment',
-      'Fibroid removal',
-      'Tubal ligation',
-      'Diagnostic laparoscopy'
-    ]
-  },
-  {
-    title: 'Ultrasound Services',
-    description: 'Advanced ultrasound imaging for accurate diagnosis and pregnancy monitoring.',
-    icon: '📡',
-    features: [
-      'Obstetric ultrasound (2D, 3D, 4D)',
-      'Fetal growth monitoring',
-      'Pelvic ultrasound',
-      'Breast ultrasound',
-      'Transvaginal ultrasound',
-      'Early pregnancy assessment'
-    ]
-  },
-  {
-    title: 'Women\'s Health Consultation',
-    description: 'Personalized consultations for all aspects of women\'s health and wellness.',
-    icon: '💊',
-    features: [
-      'Annual gynecological check-ups',
-      'Pap smear testing',
-      'STI screening and treatment',
-      'Hormonal disorder management',
-      'Menstrual disorder treatment',
-      'Preventive care counseling'
-    ]
-  }
-];
+import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function Services() {
+  const { t } = useLanguage();
+
+  const services = [
+    {
+      title: t.services.gynecology.title,
+      description: t.services.gynecology.desc,
+      icon: '👶',
+      features: t.services.gynecology.features
+    },
+    {
+      title: t.services.fertility.title,
+      description: t.services.fertility.desc,
+      icon: '🤰',
+      features: t.services.fertility.features
+    },
+    {
+      title: t.services.breast.title,
+      description: t.services.breast.desc,
+      icon: '🎗️',
+      features: t.services.breast.features
+    },
+    {
+      title: t.services.laparoscopy.title,
+      description: t.services.laparoscopy.desc,
+      icon: '🔬',
+      features: t.services.laparoscopy.features
+    },
+    {
+      title: t.services.ultrasound.title,
+      description: t.services.ultrasound.desc,
+      icon: '📡',
+      features: t.services.ultrasound.features
+    },
+    {
+      title: t.services.womensHealth.title,
+      description: t.services.womensHealth.desc,
+      icon: '💊',
+      features: t.services.womensHealth.features
+    }
+  ];
+
   return (
     <>
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">Our Services</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6">{t.services.hero.title}</h1>
             <p className="text-xl text-primary-100">
-              Specialized care in Gynecology, Obstetrics, Fertility, Breast Health, and Minimally Invasive Surgery
+              {t.services.hero.subtitle}
             </p>
           </div>
         </div>
@@ -106,10 +63,9 @@ export default function Services() {
       <section className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">Comprehensive Women's Healthcare</h2>
+            <h2 className="text-3xl font-bold mb-4">{t.services.comprehensive.title}</h2>
             <p className="text-gray-600 max-w-3xl mx-auto">
-              We provide expert medical care with a focus on women's health at every stage of life, 
-              from adolescence through pregnancy and menopause.
+              {t.services.comprehensive.subtitle}
             </p>
           </div>
 
@@ -139,35 +95,35 @@ export default function Services() {
       {/* Why Choose Us */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold mb-12 text-center">Why Choose Our Practice</h2>
+          <h2 className="text-3xl font-bold mb-12 text-center">{t.services.whyChoose.title}</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center">
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">🎓</span>
               </div>
-              <h3 className="font-bold text-lg mb-2">Expert Care</h3>
-              <p className="text-gray-600 text-sm">Board-certified specialist with years of experience</p>
+              <h3 className="font-bold text-lg mb-2">{t.services.whyChoose.expert.title}</h3>
+              <p className="text-gray-600 text-sm">{t.services.whyChoose.expert.desc}</p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">🏥</span>
               </div>
-              <h3 className="font-bold text-lg mb-2">Modern Equipment</h3>
-              <p className="text-gray-600 text-sm">Latest technology for diagnosis and treatment</p>
+              <h3 className="font-bold text-lg mb-2">{t.services.whyChoose.equipment.title}</h3>
+              <p className="text-gray-600 text-sm">{t.services.whyChoose.equipment.desc}</p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">💝</span>
               </div>
-              <h3 className="font-bold text-lg mb-2">Compassionate Approach</h3>
-              <p className="text-gray-600 text-sm">Personalized care with empathy and understanding</p>
+              <h3 className="font-bold text-lg mb-2">{t.services.whyChoose.approach.title}</h3>
+              <p className="text-gray-600 text-sm">{t.services.whyChoose.approach.desc}</p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">⏰</span>
               </div>
-              <h3 className="font-bold text-lg mb-2">Flexible Hours</h3>
-              <p className="text-gray-600 text-sm">Convenient scheduling to fit your lifestyle</p>
+              <h3 className="font-bold text-lg mb-2">{t.services.whyChoose.hours.title}</h3>
+              <p className="text-gray-600 text-sm">{t.services.whyChoose.hours.desc}</p>
             </div>
           </div>
         </div>
@@ -177,16 +133,16 @@ export default function Services() {
       <section className="py-16 md:py-24 bg-primary-600 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
-            Ready to Schedule Your Visit?
+            {t.services.cta.title}
           </h2>
           <p className="text-xl mb-8 text-primary-100 max-w-2xl mx-auto">
-            Take the first step toward better health. Book your appointment today.
+            {t.services.cta.subtitle}
           </p>
           <Link 
             href="/appointments" 
             className="inline-block bg-white text-primary-600 px-8 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors duration-200"
           >
-            Book Appointment
+            {t.services.cta.button}
           </Link>
         </div>
       </section>

@@ -1,39 +1,44 @@
+'use client';
+
 import Link from 'next/link';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function Footer() {
+  const { t } = useLanguage();
+  
   return (
     <footer className="bg-gray-900 text-gray-300">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* About */}
           <div>
             <h3 className="text-white font-heading font-bold text-lg mb-4">
-              Dr. Jlassi
+              {t.footer.title}
             </h3>
             <p className="text-sm">
-              Providing quality healthcare services with compassion and expertise for over 25 years.
+              {t.footer.description}
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
             <h3 className="text-white font-heading font-bold text-lg mb-4">
-              Quick Links
+              {t.footer.quickLinks}
             </h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <Link href="/about" className="hover:text-white transition-colors">
-                  About Us
+                  {t.footer.aboutUs}
                 </Link>
               </li>
               <li>
                 <Link href="/services" className="hover:text-white transition-colors">
-                  Services
+                  {t.nav.services}
                 </Link>
               </li>
               <li>
                 <Link href="/contact" className="hover:text-white transition-colors">
-                  Contact
+                  {t.footer.contact}
                 </Link>
               </li>
             </ul>
@@ -42,11 +47,11 @@ export default function Footer() {
           {/* Contact Info */}
           <div>
             <h3 className="text-white font-heading font-bold text-lg mb-4">
-              Contact
+              {t.footer.contactInfo}
             </h3>
             <ul className="space-y-2 text-sm">
               <li>📍 Rue de Paris, Ben Arous</li>
-              <li>📞 (+216) 98 819 243 </li>
+              <li>📞 (+216) 79 391 011 | (+216) 98 819 243</li>
               <li>✉️ naj9450@yahoo.fr</li>
             </ul>
           </div>
@@ -54,18 +59,18 @@ export default function Footer() {
           {/* Hours */}
           <div>
             <h3 className="text-white font-heading font-bold text-lg mb-4">
-              Office Hours
+              {t.footer.hours}
             </h3>
             <ul className="space-y-2 text-sm">
-              <li>Mon-Fri: 9:00 AM - 6:00 PM</li>
-              <li>Saturday: 9:00 AM - 2:00 PM</li>
-              <li>Sunday: Closed</li>
+              <li>{t.footer.hoursSchedule.weekdays}</li>
+              <li>{t.footer.hoursSchedule.saturday}</li>
+              <li>{t.footer.hoursSchedule.sunday}</li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} Dr. Jlassi Medical Practice. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} {t.footer.copyright}</p>
         </div>
       </div>
     </footer>

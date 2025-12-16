@@ -1,0 +1,354 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "bookAppointment": "Book Appointment"
+  },
+  "home": {
+    "hero": {
+      "title": "Expert Women's Healthcare",
+      "subtitle": "Specialized in Gynecology, Obstetrics, Fertility Treatment, and Minimally Invasive Surgery",
+      "description": "Providing compassionate, personalized care for women at every stage of life",
+      "bookButton": "Book Appointment",
+      "servicesButton": "Our Services"
+    },
+    "features": {
+      "experience": "20+ Years Experience",
+      "experienceDesc": "Expert in women's health",
+      "technology": "Advanced Technology",
+      "technologyDesc": "3D/4D ultrasound & laparoscopy",
+      "care": "Compassionate Care",
+      "careDesc": "Your comfort is our priority"
+    },
+    "specialties": {
+      "title": "Our Specialties",
+      "subtitle": "Comprehensive women's healthcare services with expertise and compassion",
+      "gynecology": {
+        "title": "Gynecology & Obstetrics",
+        "desc": "Complete prenatal care, pregnancy monitoring, and gynecological health services"
+      },
+      "fertility": {
+        "title": "Fertility Treatment",
+        "desc": "Expert evaluation and personalized treatment for fertility challenges"
+      },
+      "breast": {
+        "title": "Breast Diseases",
+        "desc": "Comprehensive screening, diagnosis, and treatment of breast conditions"
+      },
+      "laparoscopy": {
+        "title": "Laparoscopic Surgery",
+        "desc": "Minimally invasive procedures for faster recovery and better outcomes"
+      },
+      "ultrasound": {
+        "title": "Ultrasound Services",
+        "desc": "Advanced 2D, 3D, and 4D imaging for accurate diagnosis"
+      },
+      "womensHealth": {
+        "title": "Women's Health",
+        "desc": "Preventive care, screenings, and treatment for all stages of life"
+      },
+      "learnMore": "Learn more"
+    },
+    "whyChoose": {
+      "title": "Why Choose Our Practice",
+      "subtitle": "We combine expertise, technology, and compassion to provide exceptional care",
+      "certified": {
+        "title": "Board Certified",
+        "desc": "Specialized training and certification in gynecology & obstetrics"
+      },
+      "facility": {
+        "title": "Modern Facility",
+        "desc": "State-of-the-art equipment including 3D/4D ultrasound"
+      },
+      "personalized": {
+        "title": "Personalized Care",
+        "desc": "Individual attention and customized treatment plans"
+      },
+      "scheduling": {
+        "title": "Flexible Scheduling",
+        "desc": "Convenient appointment times to fit your schedule"
+      }
+    },
+    "cta": {
+      "title": "Ready to Take Control of Your Health?",
+      "subtitle": "Schedule your consultation today and experience compassionate, expert care",
+      "button": "Book Your Appointment"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About Our Practice",
+      "subtitle": "Dedicated to providing expert care in women's health for over 20 years"
+    },
+    "partner": {
+      "title": "Your Women's Health Partner",
+      "p1": "As a board-certified specialist in Gynecology and Obstetrics, I am committed to providing comprehensive, compassionate care for women at every stage of life. With over 15 years of experience, I have dedicated my career to helping women achieve optimal health and well-being.",
+      "p2": "My practice focuses on creating a comfortable, supportive environment where women feel heard and respected. I believe in partnering with my patients to develop personalized treatment plans that address their unique needs and concerns.",
+      "p3": "Whether you're planning a pregnancy, managing a gynecological condition, or seeking preventive care, I am here to guide you with expertise, empathy, and the latest medical advances."
+    },
+    "specializations": {
+      "title": "Areas of Specialization",
+      "obstetrics": {
+        "title": "Obstetrics",
+        "desc": "Comprehensive prenatal care, pregnancy monitoring, and delivery services to ensure the health of both mother and baby."
+      },
+      "fertility": {
+        "title": "Fertility & Sterility",
+        "desc": "Expert evaluation and treatment for couples experiencing fertility challenges, with personalized treatment plans."
+      },
+      "breast": {
+        "title": "Breast Diseases",
+        "desc": "Comprehensive breast health services including screening, diagnosis, and treatment of various breast conditions."
+      },
+      "laparoscopy": {
+        "title": "Laparoscopic Surgery",
+        "desc": "Minimally invasive surgical techniques for faster recovery, less pain, and minimal scarring."
+      },
+      "ultrasound": {
+        "title": "Ultrasound Imaging",
+        "desc": "Advanced ultrasound technology including 2D, 3D, and 4D imaging for accurate diagnosis and pregnancy monitoring."
+      },
+      "gynecology": {
+        "title": "Gynecology",
+        "desc": "Complete gynecological care including routine exams, disease prevention, and treatment of various conditions."
+      }
+    },
+    "credentials": {
+      "title": "Education & Credentials",
+      "education": "Medical Education",
+      "memberships": "Professional Memberships",
+      "md": {
+        "title": "Medical Degree (MD)",
+        "org": "Faculty of Medicine Tunis"
+      },
+      "specialization": {
+        "title": "Specialization in Gynecology & Obstetrics",
+        "org": "Residency Program, Teaching Hospital"
+      },
+      "laparoscopy": {
+        "title": "Advanced Training in Laparoscopic Surgery",
+        "org": "International Certification"
+      },
+      "boardCertified": {
+        "title": "Board Certified in Obstetrics & Gynecology",
+        "org": "National Board Certification"
+      },
+      "member": {
+        "title": "Member, Society of Gynecology & Obstetrics",
+        "org": "Active Professional Member"
+      },
+      "ultrasound": {
+        "title": "Certified Ultrasound Specialist",
+        "org": "Advanced Imaging Certification"
+      }
+    },
+    "philosophy": {
+      "title": "Our Philosophy",
+      "quote": "Every woman deserves compassionate, personalized care delivered with respect and understanding. My goal is to empower women with knowledge about their health and provide the highest quality medical care in a comfortable, supportive environment.",
+      "commitment": "I am committed to staying at the forefront of medical advances while never losing sight of the human side of medicine. Your health, comfort, and well-being are my top priorities."
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Our Services",
+      "subtitle": "Specialized care in Gynecology, Obstetrics, Fertility, Breast Health, and Minimally Invasive Surgery"
+    },
+    "comprehensive": {
+      "title": "Comprehensive Women's Healthcare",
+      "subtitle": "We provide expert medical care with a focus on women's health at every stage of life, from adolescence through pregnancy and menopause."
+    },
+    "gynecology": {
+      "title": "Gynecology & Obstetrics",
+      "desc": "Comprehensive women's health care including prenatal care, pregnancy monitoring, and gynecological examinations.",
+      "features": [
+        "Prenatal and postnatal care",
+        "Pregnancy monitoring and consultations",
+        "Delivery and labor management",
+        "Gynecological examinations",
+        "Contraception counseling",
+        "Menopause management"
+      ]
+    },
+    "fertility": {
+      "title": "Sterility & Fertility Treatment",
+      "desc": "Expert evaluation and treatment for couples experiencing fertility challenges.",
+      "features": [
+        "Fertility assessment and diagnosis",
+        "Ovulation induction",
+        "Fertility counseling",
+        "Hormonal treatment",
+        "Pre-conception counseling",
+        "Infertility management"
+      ]
+    },
+    "breast": {
+      "title": "Breast Diseases",
+      "desc": "Specialized care for breast health including screening, diagnosis, and treatment of breast conditions.",
+      "features": [
+        "Breast examination and screening",
+        "Breast ultrasound",
+        "Breast disease diagnosis",
+        "Benign breast condition treatment",
+        "Breast cancer screening",
+        "Follow-up care and monitoring"
+      ]
+    },
+    "laparoscopy": {
+      "title": "Laparoscopic Surgery",
+      "desc": "Minimally invasive surgical procedures with faster recovery and less scarring.",
+      "features": [
+        "Laparoscopic hysterectomy",
+        "Ovarian cyst removal",
+        "Endometriosis treatment",
+        "Fibroid removal",
+        "Tubal ligation",
+        "Diagnostic laparoscopy"
+      ]
+    },
+    "ultrasound": {
+      "title": "Ultrasound Services",
+      "desc": "Advanced ultrasound imaging for accurate diagnosis and pregnancy monitoring.",
+      "features": [
+        "Obstetric ultrasound (2D, 3D, 4D)",
+        "Fetal growth monitoring",
+        "Pelvic ultrasound",
+        "Breast ultrasound",
+        "Transvaginal ultrasound",
+        "Early pregnancy assessment"
+      ]
+    },
+    "womensHealth": {
+      "title": "Women's Health Consultation",
+      "desc": "Personalized consultations for all aspects of women's health and wellness.",
+      "features": [
+        "Annual gynecological check-ups",
+        "Pap smear testing",
+        "STI screening and treatment",
+        "Hormonal disorder management",
+        "Menstrual disorder treatment",
+        "Preventive care counseling"
+      ]
+    },
+    "whyChoose": {
+      "title": "Why Choose Our Practice",
+      "expert": {
+        "title": "Expert Care",
+        "desc": "Board-certified specialist with years of experience"
+      },
+      "equipment": {
+        "title": "Modern Equipment",
+        "desc": "Latest technology for diagnosis and treatment"
+      },
+      "approach": {
+        "title": "Compassionate Approach",
+        "desc": "Personalized care with empathy and understanding"
+      },
+      "hours": {
+        "title": "Flexible Hours",
+        "desc": "Convenient scheduling to fit your lifestyle"
+      }
+    },
+    "cta": {
+      "title": "Ready to Schedule Your Visit?",
+      "subtitle": "Take the first step toward better health. Book your appointment today.",
+      "button": "Book Appointment"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact Us",
+      "subtitle": "We are here to help. Reach out with any questions or concerns."
+    },
+    "getInTouch": "Get In Touch",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "officeHours": "Office Hours",
+    "hours": {
+      "weekdays": "Monday - Friday: 9:00 AM - 6:00 PM",
+      "saturday": "Saturday: 9:00 AM - 2:00 PM",
+      "sunday": "Sunday: Closed"
+    },
+    "phoneSchedule": "Mon-Fri: 9AM - 6PM",
+    "emailResponse": "We will respond within 24 hours",
+    "form": {
+      "title": "Send Us a Message",
+      "fullName": "Full Name",
+      "emailAddress": "Email Address",
+      "phoneNumber": "Phone Number",
+      "subject": "Subject",
+      "selectSubject": "Select a subject",
+      "appointmentInquiry": "Appointment Inquiry",
+      "medicalQuestion": "Medical Question",
+      "insuranceQuestion": "Insurance Question",
+      "other": "Other",
+      "message": "Message",
+      "sending": "Sending...",
+      "sendMessage": "Send Message",
+      "required": "* Required",
+      "successMessage": "Thank you! We will get back to you soon."
+    }
+  },
+  "appointments": {
+    "hero": {
+      "title": "Book an Appointment",
+      "subtitle": "Schedule your consultation for gynecology, obstetrics, or women's health services"
+    },
+    "form": {
+      "title": "Patient Information",
+      "subtitle": "Please fill out the form below to request an appointment",
+      "personalDetails": "Personal Details",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "dateOfBirth": "Date of Birth",
+      "newPatient": "Are you a new patient?",
+      "yesNew": "Yes, I'm a new patient",
+      "noExisting": "No, I'm an existing patient",
+      "appointmentDetails": "Appointment Details",
+      "preferredDate": "Preferred Date",
+      "preferredTime": "Preferred Time",
+      "selectTime": "Select a time",
+      "reasonForVisit": "Reason for Visit",
+      "selectReason": "Select a reason",
+      "prenatal": "Prenatal Care / Pregnancy Check-up",
+      "gynecology": "Gynecological Consultation",
+      "fertility": "Fertility Consultation",
+      "breast": "Breast Health Consultation",
+      "ultrasound": "Ultrasound Appointment",
+      "surgery": "Surgical Consultation",
+      "followup": "Follow-up Visit",
+      "other": "Other",
+      "insuranceProvider": "Insurance Provider",
+      "insurancePlaceholder": "e.g., Blue Cross, Aetna, Self-pay",
+      "additionalNotes": "Additional Notes",
+      "notesPlaceholder": "Any additional information we should know?",
+      "submitting": "Submitting Request...",
+      "requestButton": "Request Appointment",
+      "requiredNote": "* Required fields. We'll contact you within 24 hours to confirm your appointment.",
+      "successMessage": "Your appointment request has been received! We will contact you shortly to confirm your appointment.",
+      "successTitle": "Success!"
+    }
+  },
+  "footer": {
+    "title": "Gynecology & Obstetrics",
+    "description": "Specialized care in women's health, fertility, breast diseases, and minimally invasive surgery.",
+    "quickLinks": "Quick Links",
+    "aboutUs": "About Us",
+    "contact": "Contact",
+    "contactInfo": "Contact",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Office Hours",
+    "hoursSchedule": {
+      "weekdays": "Monday - Friday: 9:00 AM - 6:00 PM",
+      "saturday": "Saturday: 9:00 AM - 2:00 PM",
+      "sunday": "Sunday: Closed"
+    },
+    "copyright": "Gynecology & Obstetrics Specialist. All rights reserved."
+  }
+}

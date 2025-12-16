@@ -1,6 +1,11 @@
+'use client';
+
 import Link from 'next/link';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function Home() {
+  const { t } = useLanguage();
+
   return (
     <>
       {/* Hero Section */}
@@ -9,20 +14,20 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-                Expert Women's Healthcare
+                {t.home.hero.title}
               </h1>
               <p className="text-xl mb-4 text-primary-100">
-                Specialized in Gynecology, Obstetrics, Fertility Treatment, and Minimally Invasive Surgery
+                {t.home.hero.subtitle}
               </p>
               <p className="text-lg mb-8 text-primary-200">
-                Providing compassionate, personalized care for women at every stage of life
+                {t.home.hero.description}
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/appointments" className="bg-white text-primary-600 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors duration-200 text-center">
-                  Book Appointment
+                  {t.home.hero.bookButton}
                 </Link>
                 <Link href="/services" className="bg-transparent text-white border-2 border-white px-6 py-3 rounded-lg font-medium hover:bg-primary-700 transition-colors duration-200 text-center">
-                  Our Services
+                  {t.home.hero.servicesButton}
                 </Link>
               </div>
             </div>
@@ -34,8 +39,8 @@ export default function Home() {
                       <span className="text-2xl">✓</span>
                     </div>
                     <div>
-                      <h3 className="font-bold">15+ Years Experience</h3>
-                      <p className="text-primary-100">Expert in women's health</p>
+                      <h3 className="font-bold">{t.home.features.experience}</h3>
+                      <p className="text-primary-100">{t.home.features.experienceDesc}</p>
                     </div>
                   </div>
                   <div className="flex items-center space-x-4">
@@ -43,8 +48,8 @@ export default function Home() {
                       <span className="text-2xl">✓</span>
                     </div>
                     <div>
-                      <h3 className="font-bold">Advanced Technology</h3>
-                      <p className="text-primary-100">3D/4D ultrasound & laparoscopy</p>
+                      <h3 className="font-bold">{t.home.features.technology}</h3>
+                      <p className="text-primary-100">{t.home.features.technologyDesc}</p>
                     </div>
                   </div>
                   <div className="flex items-center space-x-4">
@@ -52,8 +57,8 @@ export default function Home() {
                       <span className="text-2xl">✓</span>
                     </div>
                     <div>
-                      <h3 className="font-bold">Compassionate Care</h3>
-                      <p className="text-primary-100">Your comfort is our priority</p>
+                      <h3 className="font-bold">{t.home.features.care}</h3>
+                      <p className="text-primary-100">{t.home.features.careDesc}</p>
                     </div>
                   </div>
                 </div>
@@ -67,42 +72,42 @@ export default function Home() {
       <section className="py-16 md:py-24 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Specialties</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">{t.home.specialties.title}</h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-              Comprehensive women's healthcare services with expertise and compassion
+              {t.home.specialties.subtitle}
             </p>
           </div>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
-                title: 'Gynecology & Obstetrics',
-                description: 'Complete prenatal care, pregnancy monitoring, and gynecological health services',
+                title: t.home.specialties.gynecology.title,
+                description: t.home.specialties.gynecology.desc,
                 icon: '👶'
               },
               {
-                title: 'Fertility Treatment',
-                description: 'Expert evaluation and personalized treatment for fertility challenges',
+                title: t.home.specialties.fertility.title,
+                description: t.home.specialties.fertility.desc,
                 icon: '🤰'
               },
               {
-                title: 'Breast Diseases',
-                description: 'Comprehensive screening, diagnosis, and treatment of breast conditions',
+                title: t.home.specialties.breast.title,
+                description: t.home.specialties.breast.desc,
                 icon: '🎗️'
               },
               {
-                title: 'Laparoscopic Surgery',
-                description: 'Minimally invasive procedures for faster recovery and better outcomes',
+                title: t.home.specialties.laparoscopy.title,
+                description: t.home.specialties.laparoscopy.desc,
                 icon: '🔬'
               },
               {
-                title: 'Ultrasound Services',
-                description: 'Advanced 2D, 3D, and 4D imaging for accurate diagnosis',
+                title: t.home.specialties.ultrasound.title,
+                description: t.home.specialties.ultrasound.desc,
                 icon: '📡'
               },
               {
-                title: 'Women\'s Health',
-                description: 'Preventive care, screenings, and treatment for all stages of life',
+                title: t.home.specialties.womensHealth.title,
+                description: t.home.specialties.womensHealth.desc,
                 icon: '💊'
               }
             ].map((service, index) => (
@@ -111,7 +116,7 @@ export default function Home() {
                 <h3 className="text-xl font-bold mb-3">{service.title}</h3>
                 <p className="text-gray-600 mb-4">{service.description}</p>
                 <Link href="/services" className="text-primary-600 font-medium hover:text-primary-700">
-                  Learn more →
+                  {t.home.specialties.learnMore} →
                 </Link>
               </div>
             ))}
@@ -123,9 +128,9 @@ export default function Home() {
       <section className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Why Choose Our Practice</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">{t.home.whyChoose.title}</h2>
             <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-              We combine expertise, technology, and compassion to provide exceptional care
+              {t.home.whyChoose.subtitle}
             </p>
           </div>
 
@@ -134,32 +139,32 @@ export default function Home() {
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">🎓</span>
               </div>
-              <h3 className="font-bold text-lg mb-2">Board Certified</h3>
-              <p className="text-gray-600">Specialized training and certification in gynecology & obstetrics</p>
+              <h3 className="font-bold text-lg mb-2">{t.home.whyChoose.certified.title}</h3>
+              <p className="text-gray-600">{t.home.whyChoose.certified.desc}</p>
             </div>
 
             <div className="text-center">
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">🏥</span>
               </div>
-              <h3 className="font-bold text-lg mb-2">Modern Facility</h3>
-              <p className="text-gray-600">State-of-the-art equipment including 3D/4D ultrasound</p>
+              <h3 className="font-bold text-lg mb-2">{t.home.whyChoose.facility.title}</h3>
+              <p className="text-gray-600">{t.home.whyChoose.facility.desc}</p>
             </div>
 
             <div className="text-center">
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">💝</span>
               </div>
-              <h3 className="font-bold text-lg mb-2">Personalized Care</h3>
-              <p className="text-gray-600">Individual attention and customized treatment plans</p>
+              <h3 className="font-bold text-lg mb-2">{t.home.whyChoose.personalized.title}</h3>
+              <p className="text-gray-600">{t.home.whyChoose.personalized.desc}</p>
             </div>
 
             <div className="text-center">
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-3xl">⏰</span>
               </div>
-              <h3 className="font-bold text-lg mb-2">Flexible Scheduling</h3>
-              <p className="text-gray-600">Convenient appointment times to fit your schedule</p>
+              <h3 className="font-bold text-lg mb-2">{t.home.whyChoose.scheduling.title}</h3>
+              <p className="text-gray-600">{t.home.whyChoose.scheduling.desc}</p>
             </div>
           </div>
         </div>
@@ -169,13 +174,13 @@ export default function Home() {
       <section className="py-16 md:py-24 bg-primary-600 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
-            Ready to Take Control of Your Health?
+            {t.home.cta.title}
           </h2>
           <p className="text-xl mb-8 text-primary-100 max-w-2xl mx-auto">
-            Schedule your consultation today and experience compassionate, expert care
+            {t.home.cta.subtitle}
           </p>
           <Link href="/appointments" className="inline-block bg-white text-primary-600 px-8 py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors duration-200">
-            Book Your Appointment
+            {t.home.cta.button}
           </Link>
         </div>
       </section>
