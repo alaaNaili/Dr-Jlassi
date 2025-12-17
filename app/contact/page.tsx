@@ -95,7 +95,7 @@ export default function Contact() {
                   </div>
                   <div className="ml-4">
                     <h3 className="font-bold text-lg mb-1">{t.contact.phone}</h3>
-                    <p className="text-gray-600">(+216) 79 391 011 | (+216) 98 819 243</p>
+                    <p className="text-gray-600">(+216) 79 391 011 | (+216) 95 243 446 | (+216) 98 819 243</p>
                     <p className="text-sm text-gray-500">{t.contact.phoneSchedule}</p>
                   </div>
                 </div>

@@ -29,7 +29,7 @@ export default function Navbar() {
               <span className="text-white text-xl font-bold">Dr.</span>
             </div>
             <span className="text-lg md:text-xl font-heading font-bold text-gray-900">
-              Khelifi Najoua
+              Khelifi (Jlassi) Najoua
             </span>
           </Link>
 
